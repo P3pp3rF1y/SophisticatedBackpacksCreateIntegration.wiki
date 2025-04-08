@@ -1,4 +1,6 @@
 Sophisticated Backpacks Create Integration is a full-featured integration of Sophisticated Backpacks with Create, making it possible to use Sophisticated Backpacks on Create contraptions not only as portable storage, but with all of their powerful inventory management features and upgrades fully functional. This addon mod brings advanced backpack-based storage to moving contraptions, allowing for highly customizable and automated storage systems in motion.
+
+
 ![Sophisticated Backpacks on Create contraptions](https://github.com/user-attachments/assets/0bd6b217-0ed1-49be-ad44-a4f416e168a4)
 
 ### Contraption Backpacks
